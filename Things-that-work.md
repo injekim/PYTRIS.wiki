@@ -36,6 +36,8 @@
 - Maxed out rows get emptied out.
 
 ## Sound effects
-More on [Resources]()
+More on [Resources](https://github.com/k0626089/PYTRIS/wiki/Resources)
 
-## Game over when screen is full
+## Game over when the board is full
+
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameover.png" width="35%">
