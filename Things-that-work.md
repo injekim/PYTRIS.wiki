@@ -8,11 +8,11 @@
 ## Displays
 <img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameplay.png" width="35%">
 
-### Next block indicator
-- Next block is displayed on the right.
 ### Hold block Function
 - Holds current block when L_SHIFT is pressed.
 - Holded block is displayed on the right.
+### Next block indicator
+- Next block is displayed on the right.
 ### Score display
 - Current score is displayed on the right.
 
