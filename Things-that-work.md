@@ -1,6 +1,10 @@
 ## Start screen with blinking text
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/start.gif" width="30%">
+
 ## Randomly generated tetrimino blocks
 - New block is randomly choosed from 7 tetriminos.
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/tetriminos.png" width="60%">
+
 ## Next block indicator
 - Next block is displayed on the right.
 ## Hold block Function
