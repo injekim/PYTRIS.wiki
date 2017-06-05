@@ -4,3 +4,7 @@
 ## Level system
 - Increase speed according to levels.
 - Increase score per line according to levels.
+
+## High score system
+
+## Ghost
