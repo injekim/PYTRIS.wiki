@@ -13,6 +13,35 @@
 - Stops block from moving over walls.
 - Stops rotation when it's impossible.
 ## Remove maxed out rows
+- Maxed out rows get emptied out.
 ## Sound effect for button clicks
+#### Start button / Continue button
+
+    assets/sounds/SFX_ButtonUp.wav
+
+#### Left / Right / Up / Down Arrows
+
+    assets/sounds/SFX_PieceMoveLR.wav
+
+#### Space bar(in game)
+
+    assets/sounds/SFX_PieceHardDrop.wav
+
 ## Sound effect for Single, Double, Triple and TETRIS
+#### Single line clear
+
+    assets/sounds/SFX_SpecialLineClearSingle.wav
+
+#### Double line clear
+
+    assets/sounds/SFX_SpecialLineClearDouble.wav
+
+#### Triple line clear
+
+    assets/sounds/SFX_SpecialLineClearTriple.wav
+
+#### Tetris
+
+    assets/sounds/SFX_SpecialTetris.wav
+
 ## Game over when screen is full
