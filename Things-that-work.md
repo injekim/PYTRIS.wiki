@@ -5,47 +5,37 @@
 - New block is randomly choosed from 7 tetriminos.
 <img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/tetriminos.png" width="60%">
 
-## Next block indicator
+## Displays
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameplay.png" width="35%">
+
+### Next block indicator
 - Next block is displayed on the right.
-## Hold block Function
+### Hold block Function
 - Holds current block when L_SHIFT is pressed.
 - Holded block is displayed on the right.
-## Score display
+### Score display
 - Current score is displayed on the right.
+
 ## Preventing invalid moves
-- Stops block from penetrate other blocks.
-- Stops block from moving over walls.
-- Stops rotation when it's impossible.
+#### Prevents new blocks from penetrating bottom blocks.
+
+    is_bottom(x, y, mino, r)
+
+#### Prevents blocks from moving over walls.
+
+    is_leftedge(x, y, mino, r)
+
+
+    is_rightedge(x, y, mino, r)
+
+#### Stops rotation when it's impossible.
+
+    is_turnable(x, y, mino, r)
+
 ## Remove maxed out rows
 - Maxed out rows get emptied out.
-## Sound effect for button clicks
-#### Start button / Continue button
 
-    assets/sounds/SFX_ButtonUp.wav
-
-#### Left / Right / Up / Down Arrows
-
-    assets/sounds/SFX_PieceMoveLR.wav
-
-#### Space bar(in game)
-
-    assets/sounds/SFX_PieceHardDrop.wav
-
-## Sound effect for Single, Double, Triple and TETRIS
-#### Single line clear
-
-    assets/sounds/SFX_SpecialLineClearSingle.wav
-
-#### Double line clear
-
-    assets/sounds/SFX_SpecialLineClearDouble.wav
-
-#### Triple line clear
-
-    assets/sounds/SFX_SpecialLineClearTriple.wav
-
-#### Tetris
-
-    assets/sounds/SFX_SpecialTetris.wav
+## Sound effects
+More on [Resources]()
 
 ## Game over when screen is full
