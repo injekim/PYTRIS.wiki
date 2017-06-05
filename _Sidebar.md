@@ -11,5 +11,5 @@
 # Plans
 [[Future plans]]
 
-# Informations
+# Extras
 [[Resources]]
