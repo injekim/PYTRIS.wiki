@@ -28,7 +28,7 @@
 
     is_rightedge(x, y, mino, r)
 
-#### Stops rotation when it's impossible.
+#### Stops blocks from rotating when it's impossible.
 
     is_turnable(x, y, mino, r)
 
