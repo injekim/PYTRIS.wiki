@@ -3,6 +3,8 @@
 
 [[How to run]]
 
+[[How to play]]
+
 # Functions
 [[Things that work]]
 
