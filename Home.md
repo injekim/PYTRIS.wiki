@@ -1,6 +1,6 @@
 # PYTRIS™
 tetris made with pygame
 
-<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/play.gif" width="30%">
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameplay.gif" width="30%">
 
 #### Click items on the right for further details.
