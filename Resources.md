@@ -2,7 +2,7 @@
 [pygame](https://pygame.org/) (1.9.3)
 
 ## Sound source
-https://www.sounds-resource.com/pc_computer/tetriszone/sound/586/
+[source](https://www.sounds-resource.com/pc_computer/tetriszone/sound/586/)
 
 ### Sound effect for button clicks
 #### Start button / Continue button
