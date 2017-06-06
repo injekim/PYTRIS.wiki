@@ -1,8 +1,6 @@
 # Overview
 [[Home]]
 
-[[How to run]]
-
 [[How to play]]
 
 # Functions
