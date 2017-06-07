@@ -1,12 +1,12 @@
 ## Start screen with blinking text
-<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/start.gif" width="30%">
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/start.gif" width="250">
 
 ## Randomly generated tetrimino blocks
 - New block is randomly choosed from 7 tetriminos.
-<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/tetriminos.png" width="60%">
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/tetriminos.png" width="500">
 
 ## Displays
-<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameplay.png" width="35%">
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameplay.png" width="300">
 
 ### Holded block
 - Holds current block when L_SHIFT is pressed.
@@ -48,4 +48,4 @@ More on [Resources](https://github.com/k0626089/PYTRIS/wiki/Resources)
 
 ## Game over when the board is full
 
-<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameover.png" width="35%">
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameover.png" width="300">
