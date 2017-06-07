@@ -23,3 +23,12 @@ Execute the command below
 | Soft drop    | Down arrow  |
 | Hard drop    | Space       |
 | Hold block   | Left shift  |
+
+## Score board
+| Action       | Score       |
+|--------------|-------------|
+| Block drop   | 10 * level  |
+| Single       | 50 * level  |
+| Double       | 150 * level |
+| Triple       | 350 * level |
+| Tetris       | 1000 * level|
