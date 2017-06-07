@@ -8,13 +8,21 @@
 ## Displays
 <img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameplay.png" width="35%">
 
-### Hold block Function
+### Holded block
 - Holds current block when L_SHIFT is pressed.
 - Holded block is displayed on the right.
-### Next block indicator
+### Next block
 - Next block is displayed on the right.
-### Score display
+### Score
 - Current score is displayed on the right.
+### level
+- Current level is displayed on the right.
+### Goal
+- Lines required for next level is displayed on the right.
+
+## Level system
+- Increase speed according to levels.
+- Increase score per line according to levels.
 
 ## Preventing invalid moves
 #### Prevents new blocks from penetrating bottom blocks.
