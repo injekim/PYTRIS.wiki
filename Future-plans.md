@@ -3,3 +3,6 @@
 
 ## High score system
 - Keep the highest score and display it on the start screen.
+
+## Pause
+- Pause the game.
