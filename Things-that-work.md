@@ -20,6 +20,9 @@
 ### Goal
 - Lines required for next level is displayed on the right.
 
+## Ghost
+- Ghost mino at the bottom for enhanced game experience.
+
 ## Level system
 - Increase speed according to levels.
 - Increase score per line according to levels.
