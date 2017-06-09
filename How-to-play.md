@@ -23,6 +23,7 @@ Execute the command below
 | Soft drop    | Down arrow  |
 | Hard drop    | Space       |
 | Hold block   | Left shift  |
+| Pause game   | Esc         |
 
 ## Score board
 | Action       | Score       |
