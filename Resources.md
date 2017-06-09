@@ -1,6 +1,9 @@
 ## Framework
 [pygame](https://pygame.org/) (1.9.3)
 
+## Fonts
+- OpenSans
+
 ## Sound source
 [source](https://www.sounds-resource.com/pc_computer/tetriszone/sound/586/)
 
