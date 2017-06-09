@@ -23,6 +23,9 @@
 ## Ghost
 - Ghost mino at the bottom for enhanced game experience.
 
+## Pause
+- Pause the game when 'esc' key is pressed.
+
 ## Level system
 - Increase speed according to levels.
 - Increase score per line according to levels.
