@@ -24,6 +24,8 @@
 - Ghost mino at the bottom for enhanced game experience.
 
 ## Pause
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/paused.png" width="300">
+
 - Pause the game when 'esc' key is pressed.
 
 ## Level system
