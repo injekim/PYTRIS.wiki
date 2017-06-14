@@ -33,18 +33,25 @@
 - Increase score per line according to levels.
 
 ## Preventing invalid moves
-#### Prevents new blocks from penetrating bottom blocks.
+### Prevents new blocks from penetrating bottom blocks.
 
     is_bottom(x, y, mino, r)
 
-#### Prevents blocks from moving over walls.
+### Prevents blocks from moving over walls.
 
     is_leftedge(x, y, mino, r)
 
 
     is_rightedge(x, y, mino, r)
 
-#### Stops blocks from rotating when it's impossible.
+## Kick
+### Floor kick
+- Nudge the block up when it's impossible to turn without it.
+
+### Wall kick
+- Nudge the block sideways when it's impossible to turn without it.
+
+### Used function
 
     is_turnable(x, y, mino, r)
 
