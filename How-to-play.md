@@ -15,16 +15,16 @@ Execute the command below
 - [Install pygame](https://www.pygame.org/wiki/GettingStarted)
 
 ## Commands
-| Command      | Key         |
-|--------------|-------------|
-| Move left    | Left arrow  |
-| Move right   | Right arrow |
-| Rotate right | Up arrow    |
-| Rotate left  | Z           |
-| Soft drop    | Down arrow  |
-| Hard drop    | Space       |
-| Hold block   | Left shift  |
-| Pause game   | Esc         |
+| Command      | Key           |
+|--------------|---------------|
+| Move left    | Left          |
+| Move right   | Right         |
+| Rotate right | Up / X        |
+| Rotate left  | Left ctrl / Z |
+| Soft drop    | Down arrow    |
+| Hard drop    | Space         |
+| Hold block   | Left shift / C|
+| Pause game   | Esc           |
 
 ## Score board
 | Action       | Score       |
