@@ -2,7 +2,8 @@
 [pygame](https://pygame.org/) (1.9.3)
 
 ## Fonts
-- OpenSans
+- OpenSans(Apache License)
+- Inconsolata(SIL Open Font License)
 
 ## Sound source
 [source](https://www.sounds-resource.com/pc_computer/tetriszone/sound/586/)
