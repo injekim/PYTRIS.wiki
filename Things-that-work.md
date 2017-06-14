@@ -63,4 +63,4 @@ More on [Resources](https://github.com/k0626089/PYTRIS/wiki/Resources)
 
 ## Game over when the board is full
 
-<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameover.png" width="300">
+<img src="https://raw.githubusercontent.com/k0626089/PYTRIS/master/assets/images/gameover_1.png" width="300">
