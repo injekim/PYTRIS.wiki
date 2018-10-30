@@ -1,6 +1,6 @@
 Who am I
 --------
-Jason Kim (김인제)
+Inje Kim (김인제)
 
 Hanyang Univ. 2016003418
 
